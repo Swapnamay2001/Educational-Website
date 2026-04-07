@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" >
+    <head>
+        <meta charset="utf-8">
+        <title>StudyCSE</title>
+        <!-- Swiper css link -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+        <link rel="stylesheet" href="css/styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        
+    </head>
+
+    <body>
+        
+
+        <!-- header section start-->
+        <header class="header">
+            <section class="flex">
+
+                <a href="#home" class="logo">StudyCSE.</a>
+
+                <nav class="navbar">
+                    <a href="index.html#home">home</a>
+                    <a href="index.html#about">about</a>
+                    <a href="index.html#subjects">subjects</a>
+                    <a href="index.html#reviews">reviews</a>
+                    <a href="index.html#contact">contact</a>
+                </nav>
+
+                
+                 <div id="menu-btn" class="fa fa-bars"></div>
+                
+
+            </section>
+
+        </header>
+
+        <!--header section ends-->
+
+
+        <!--Syllabus section start-->
+
+        <section class="math">
+
+            <div class="syllabus">
+                <h3>Syllabus</h3>
+                <ol>
+                    <li>Set Theory</li>
+                    <li>Logic</li>
+                    <li>Combinatorics</li>
+                    <li>Graph Theory</li>
+                
+                </ol>
+            </div>
+
+        </section>
+
+        <!--Syllabus section ends-->
+
+        <!-- Set Theory Starts-->
+
+        <section class="set-theory">
+
+            <h3>Set Theory</h3>
+
+            <div class="definition">
+
+                <h4>Sets:</h4>
+                <p>
+                        A set is an unordered collection of different elements. A set can be written explicitly by listing
+                    its elements using set bracket. If the order of the elements is changed or any element of a set is repeated,
+                     it does not make any change in the set.
+    
+                </p>
+            </div>
+            <div class="example">
+                <h4>Some Examples of Sets</h4>
+                <ul>
+                    <li>A set of all positive integers</li>
+                    <li>A set of all planets in the solar system</li>
+                    <li>A set of all the states in India</li>
+                    <li>A set of all the lowercase letters of the alphabet</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+         <!-- Set Theory ends-->
+
+          <!-- Contact section starts-->
+
+        <section class="contact" id="contact">
+
+            <h1 class="heading"><span>contact</span> us</h1>
+
+            <div class="row">
+
+                <div class="image">
+                    <img src="images/Contact us.svg" alt="">
+                </div>
+
+                <form action="mailto: swapnamaysamui@gmail.com" method="post">
+                    <span>your name</span>
+                    <input type="text" required placeholder="enter your full name" maxlength="50" 
+                    name="name" class="box">
+                    <span>your email</span>
+                    <input type="email" required placeholder="enter your valid email" maxlength="50" 
+                    name="email" class="box">
+                    <span>your number</span>
+                    <input type="number" required placeholder="enter your valid number" max="9999999999"  min="0"
+                    name="number" class="box" onkeypress="if(this.value.length == 10) return false;">
+                    <span>select subjects</span>
+                    <select name="subjects" class="box required">
+                        <option value="" disabled selected>select the subject --</option>
+                        <option value="General Aptitude">General Aptitude</option>
+                        <option value="Discrete Mathematics">Discrete Mathematics</option>
+                        <option value="Digital Electronics">Digital Electronics</option>
+                        <option value="Computer Organization and Architecture">Computer Organization and Architecture</option>
+                        <option value="Programming and Data Structure">Programming and Data Structure</option>
+                        <option value="Theory of Computation">Theory of Computation</option>
+                        <option value="Compiler Design">Compiler Design</option>
+                        <option value="Operating System">Operating System</option>
+                        <option value="Database Management System">Database Management System</option>
+                        <option value="Computer Networks">Computer Networks</option>
+                    </select>
+                    <span>select gender</span>
+                    <div class="radio">
+                        <input type="radio" name="gender" value="male" id="male">
+                        <label for="male">male</label>
+                        <input type="radio" name="gender" value="female" id="female">
+                        <label for="female">female</label>
+                    </div>
+                    <input type="submit" value="send message" class="btn" name="send">
+                </form>
+
+            </div>
+
+
+        </section>
+
+
+         <!-- Contact section ends-->
+
+         <!-- footer section starts-->
+
+         <footer class="footer">
+
+            <section>
+
+                <div class="share">
+                    <a href="#" class="fa fa-facebook-f"></a>
+                    <a href="#" class="fa fa-twitter"></a>
+                    <a href="#" class="fa fa-linkedin"></a>
+                    <a href="#" class="fa fa-instagram"></a>
+                </div>
+
+                <div class="credit">&copy; Copyright @ 2024 by <span>Swapnamay Samui</span> | all rights reserved!</div>
+            </section>
+         </footer>
+
+          <!-- footer section ends-->
+
+
+
+
+
+
+
+
+         
+         <!-- custom js link-->
+         <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+        <!-- custom js link-->
+        <script src="javaScript/script.js"></script>
+    </body>
+
+</html>
